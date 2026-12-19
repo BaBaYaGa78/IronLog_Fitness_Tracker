@@ -2,6 +2,11 @@
 
 A mobile-first workout logging and Double Progression tracker built with React, Vite, and Tailwind CSS. Logs work offline in your browser via `localStorage` and optionally sync to your own Google Sheet (`Workout_Tracker_DB`) with strict least-privilege Google Drive access.
 
+## Using the App
+
+- **Try it locally (no account needed):** Every workout, exercise, chart, target, and CSV export works right away in your browser using `localStorage`.
+- **Google Drive / Sheets sync:** If you are visiting a hosted copy, Google Sign-In may be restricted to approved test users unless the host published their Google OAuth consent screen. If you want your own Google Drive sync, fork this repo and follow the **Self-Hosting** steps below with your own free Firebase project.
+
 ## Features
 
 - **Fast Workout Logging** — Add exercises with a keyboard-friendly mobile search picker, create custom movements inline, collapse/expand individual exercises (or all at once), duplicate the last set, or load your previous session. Newly added exercises appear at the top so you never lose your place.
