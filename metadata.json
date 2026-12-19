@@ -1,0 +1,6 @@
+{
+  "name": "IronLog",
+  "description": "Mobile-first workout logging and Double Progression tracker backed by Google Sheets with strict drive.file access, weekly intensity comparisons, and AI-ready CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
