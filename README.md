@@ -2,6 +2,8 @@
 
 A mobile-first workout logging and Double Progression tracker built with React, Vite, and Tailwind CSS. Logs work offline in your browser via `localStorage` and optionally sync to your own Google Sheet (`Workout_Tracker_DB`) with strict least-privilege Google Drive access.
 
+**Live Demo:** [iron-log-fitness-tracker.vercel.app](https://iron-log-fitness-tracker.vercel.app)
+
 ## Using the App
 
 - **Try it locally (no account needed):** Every workout, exercise, chart, target, and CSV export works right away in your browser using `localStorage`.
